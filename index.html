@@ -366,7 +366,7 @@
   <div class="wrap">
     <div>
       <h1>Every great mind starts with one move.</h1>
-      <p class="lede">Free chess lessons for kids every Friday at the Spuyten Duyvil Library. Whether you've never played before or you already know your openings, come learn and play with us.</p>
+      <p class="lede">Welcome!! The Great Chess Piece offers free chess lessons for kids every Friday at the Spuyten Duyvil Library. Whether you've never played before or you already know your openings, come learn and play with us!</p>
       <div class="hero-actions">
         <a href="#join" class="btn btn-primary">Join for free</a>
         <a href="#events" class="btn btn-ghost">See the schedule</a>
@@ -392,9 +392,9 @@
       <div class="section-head" style="margin-bottom:24px;">
         <h2>Run by players, for kids</h2>
       </div>
-      <p>The Great Chess Piece is run by <strong>Madison Wu</strong> and <strong>Summer Li</strong>, two nationally ranked women's chess players who have spent years tutoring kids.</p>
-      <p>Beginners work with Madison on the basics: how the pieces move, how to checkmate, and how to play a full game. Kids who already play work with Summer on tactics, strategy, and real games.</p>
-      <p>We started this program to give more kids, and especially more girls, a seat at the board. It's free, and it always will be.</p>
+      <p>The Great Chess Piece is run by <strong>Summer Li</strong> and <strong>Madison Wu</strong>, two nationally ranked women's chess players who have spent years tutoring kids.</p>
+      <p>Beginners work with Madison on the basics, learning how the pieces move, how to checkmate, and how to play a full game. Kids who already play work with Summer on tactics and strategy, as well as playing real, tournament-style games.</p>
+      <p>We started this program to give more kids, and especially more girls, a seat at the board. Our program is free, so feel free to come join anytime!</p>
     </div>
 
     <figure class="scoresheet">
@@ -426,8 +426,7 @@
 <section id="coaches">
   <div class="wrap">
     <div class="section-head">
-      <h2>Meet your coaches</h2>
-      <p>Two nationally ranked women's chess players bring real tournament experience and years of tutoring to every session.</p>
+      <h2>Meet your coaches!</h2>
     </div>
     <div class="coach-list">
       <article class="coach">
@@ -448,7 +447,7 @@
             <div class="coach-role">Co-founder, head coach for intermediate and advanced players</div>
           </div>
         </div>
-        <p>Summer has played chess for 7 years and has been nationally ranked for the past 3. She co-founded The Great Chess Piece after noticing the gender imbalance in competitive chess, and she wants more girls to feel they belong at the board. A co-leader of her school's math team, she loves machine learning and has spent three years doing research in astrophysics, neuroscience, bioinformatics, and now computational chess. Her art has won national awards and been exhibited at the Met. Off the board, you'll find her at a concert.</p>
+        <p>Summer has played chess for 7 years and has been nationally ranked for the past 3. She co-founded The Great Chess Piece after noticing the gender imbalance in competitive chess, and she wants more girls to feel they belong at the board. A co-leader of her school's math team, she loves machine learning and has spent three years doing research in astrophysics, neuroscience, bioinformatics, and now computational chess. Her art has won national awards and been exhibited at the Met. Off the board, you'll find her at a concert or listening to music.</p>
       </article>
     </div>
   </div>
@@ -484,7 +483,7 @@
     <div class="join">
       <div>
         <h2>Ready to make your first move?</h2>
-        <p>Signing up takes about two minutes. It's free, and you don't need any chess experience.</p>
+        <p>Sign up! (Or show up to NYPL Spuyten Duyvil Library)</p>
       </div>
       <div class="join-cta">
         <a href="https://docs.google.com/forms/d/e/1FAIpQLSeQKUAH6P0RXWulYfof2eOdaRsX8xOPw3RcJ4bbovur1lH-9w/viewform" class="btn btn-primary" id="form-link" target="_blank" rel="noopener">Open the sign-up form</a>
@@ -539,134 +538,133 @@
   // "date" is the Friday the session happens (YYYY-MM-DD). The site uses it to
   // work out which week is "current" and which sessions are still upcoming,
   // so there are no manual updates needed. Add  tag: "Tournament"  to label a week.
-  const curriculum = [
-    {
+  const curriculum = [{
       date: "2026-10-02",
       title: "Meet the Board",
-      description: "Students learn the chessboard layout, how to set up all 32 pieces correctly, and basic chess notation.",
-      objectives: ["Set up a board from memory", "Name each piece and its starting square", "Read simple square coordinates (e.g. e4)"]
+      description: "First meeting. We go over how the board is labeled, where each piece starts, and how to read a square like e4. Most of the session is just setting up boards until it feels automatic.",
+      objectives: ["Set up the board correctly without help", "Read and call out squares like e4 or c6"]
     },
     {
       date: "2026-10-09",
       title: "How the Pieces Move",
-      description: "A hands-on walkthrough of how each piece moves and captures, with lots of practice on an empty board.",
-      objectives: ["Move every piece correctly", "Understand legal vs. illegal moves", "Practice simple captures"]
+      description: "We go piece by piece through how everything moves and captures, then spend the rest of the time on mini-games with only a few pieces on the board, like pawn wars.",
+      objectives: ["Move and capture with every piece without needing reminders"]
     },
     {
       date: "2026-10-16",
       title: "Check and Checkmate",
-      description: "Introducing the goal of the game: what check and checkmate actually mean, and how to spot them.",
-      objectives: ["Recognize when a king is in check", "Deliver a basic checkmate", "Avoid moving into check"]
+      description: "What check and checkmate actually mean, plus the difference between checkmate and stalemate, which trips up a lot of new players.",
+      objectives: ["Get out of check by moving, blocking, or capturing", "Find mate-in-one in a puzzle set"]
     },
     {
       date: "2026-10-23",
       title: "Special Moves",
-      description: "Covering the game's trickier rules — castling, en passant, and pawn promotion.",
-      objectives: ["Castle kingside and queenside", "Explain en passant", "Promote a pawn correctly"]
+      description: "Castling, en passant, and pawn promotion. En passant always gets the most questions, so we leave extra time for it.",
+      objectives: ["Know when castling is and isn't allowed", "Spot an en passant capture in a real game", "Promote a pawn, and know you don't always have to pick a queen"]
     },
     {
       date: "2026-10-30",
       title: "Opening Principles",
-      description: "Simple, memorable rules for the first few moves of any game: control the center, develop pieces, keep the king safe.",
-      objectives: ["Play a solid opening move", "Explain why the center matters", "Avoid early queen moves"]
+      description: "No memorizing lines yet. Just the basic ideas for the first ten or so moves: fight for the center, get your knights and bishops out, and castle early. We also show how to stop Scholar's Mate, since someone always tries it.",
+      objectives: ["Develop new pieces instead of moving the same one twice", "Defend against Scholar's Mate"]
     },
     {
       date: "2026-11-06",
       title: "Tactics I: Forks & Pins",
-      description: "Our first tactics session — spotting moves that attack two things at once.",
-      objectives: ["Identify a fork", "Identify a pin", "Find a simple tactic in a practice position"]
+      description: "Our first tactics day. A fork attacks two pieces at once, and a pin keeps a piece stuck because something more valuable is behind it. We work through a puzzle set as a group first, then in pairs.",
+      objectives: ["Find forks in puzzles, especially knight forks", "Tell when a pinned piece legally can't move", "Use a pin to win material"]
     },
     {
       date: "2026-11-13",
       title: "Tactics II: Skewers & Discoveries",
-      description: "Building on last week with two more tactical patterns players use to win material.",
-      objectives: ["Identify a skewer", "Identify a discovered attack", "Combine tactics in a mini puzzle set"]
+      description: "Two more patterns that show up constantly in real games. A skewer is basically a pin in reverse, so this builds directly on last week.",
+      objectives: ["Spot skewers along open lines", "Solve mixed puzzle sets without being told which tactic to look for"]
     },
     {
       date: "2026-11-20",
       title: "Endgame Basics",
-      description: "What happens when most pieces are off the board — king and pawn endgames and the idea of opposition.",
-      objectives: ["Explain the idea of opposition", "Promote a lone pawn with king support", "Recognize a drawn king-and-pawn ending"]
+      description: "Mostly king and pawn endings. The big idea is opposition, which often decides whether a pawn promotes or the game ends in a draw.",
+      objectives: ["Use opposition to walk a pawn up to promotion", "Know when a king-and-pawn ending is a draw"]
     },
     {
       date: "2026-12-04",
       title: "Checkmate Patterns",
-      description: "The classic mates every player should know by heart, so finishing a winning game becomes automatic.",
-      objectives: ["Deliver a back-rank mate", "Mate with two rooks (the ladder)", "Mate with king and queen against a lone king"]
+      description: "Back-rank mates and the standard checkmates with extra material. A lot of beginners reach winning positions and then can't finish, so the goal here is to make these automatic.",
+      objectives: ["Mate with king and queen against a lone king", "Mate with two rooks", "Watch for back-rank mates in your own games", "Mate with king and rook (stretch goal)"]
     },
     {
       date: "2026-12-11",
       title: "Piece Values & Smart Trades",
-      description: "How much each piece is worth, and how to decide whether a trade actually helps you.",
-      objectives: ["Know the point value of each piece", "Count material before trading", "Spot when a trade helps the player who's ahead"]
+      description: "The usual point values (pawn 1, knight and bishop 3, rook 5, queen 9) and why they're only a starting point. Most of the meeting is about deciding when a trade is actually good for you.",
+      objectives: ["Count material before making a trade", "Trade pieces when you're ahead and avoid trades when you're behind"]
     },
     {
       date: "2026-12-18",
       title: "Winter Mini-Tournament",
       tag: "Tournament",
-      description: "A friendly, low-pressure tournament before winter break. Everyone plays, and every game gets a quick review with a coach.",
-      objectives: ["Play complete games with a partner", "Record a game in notation", "Review one game with a coach"]
+      description: "A short, low-pressure tournament before break. Everyone plays every round, and afterward each player goes over one of their games with a coach.",
+      objectives: ["Write down a full game in notation", "Go over one game with a coach"]
     },
     {
       date: "2027-01-08",
       title: "Welcome Back: Puzzle Rush",
-      description: "Shaking off the winter break with a fast-paced review of everything from the fall, in puzzle form.",
-      objectives: ["Review fall tactics and checkmates", "Solve puzzles against the clock", "Set a personal puzzle goal for the spring"]
+      description: "First meeting after break. Timed puzzles covering the whole fall, mostly so we can see what stuck and what needs another look.",
+      objectives: ["Set a puzzle goal for the spring"]
     },
     {
       date: "2027-01-15",
       title: "Making a Plan",
-      description: "What to do after the opening: looking at the position and choosing a plan instead of moving at random.",
-      objectives: ["Find your worst-placed piece", "Pick a target to attack", "Explain the plan behind a move"]
+      description: "What to do once the opening is over and there's nothing obvious to attack. We look at a few positions together and talk through how to pick a plan instead of just making moves.",
+      objectives: ["Find your worst-placed piece and improve it", "Explain why you played a move, not just what it was"]
     },
     {
       date: "2027-01-22",
       title: "Pawn Structure",
-      description: "Pawns are the skeleton of the position. We look at strong and weak pawns and how they shape the game.",
-      objectives: ["Spot doubled, isolated, and passed pawns", "Use a passed pawn", "Avoid creating weaknesses"]
+      description: "Pawns can't move backward, so every pawn move changes the position for good. We cover doubled, isolated, and passed pawns and what each one means for both sides.",
+      objectives: ["Recognize doubled, isolated, and passed pawns", "Push a passed pawn with support from your pieces", "Think twice before a pawn move you can't take back"]
     },
     {
       date: "2027-01-29",
       title: "Attacking the King",
-      description: "How to build an attack: bringing pieces toward the king, opening lines, and knowing when to strike.",
-      objectives: ["Bring more attackers than defenders", "Open a file toward the king", "Recognize a weakened king position"]
+      description: "How to set up an attack instead of sending pieces at the king one at a time. The main rule of thumb is not to attack until you have more pieces there than your opponent has defending.",
+      objectives: ["Bring extra pieces toward the king before attacking", "Open a file for your rooks", "Notice when the pawns in front of a castled king have been weakened"]
     },
     {
       date: "2027-02-05",
       title: "Defense & Counterattack",
-      description: "The other side of attacking: staying calm under pressure and turning the tables.",
-      objectives: ["Ask \"what is my opponent threatening?\" every move", "Defend with the least valuable piece", "Find a counterattack when defending is hard"]
+      description: "Most games between players at the same level are lost by missing a threat, not by getting outplayed. This week is about slowing down and checking what your opponent wants before every move.",
+      objectives: ["Ask \"what is my opponent threatening?\" before each move", "Look for a counterattack when passive defense isn't working"]
     },
     {
       date: "2027-02-12",
       title: "Rook Endgames",
-      description: "The most common endgame in chess, with the key ideas that save half-points and win games.",
-      objectives: ["Put rooks behind passed pawns", "Cut off the enemy king", "Activate the king in the endgame"]
+      description: "The most common endgame in real games, and one that a lot of club players handle badly. We keep it to a few key rules.",
+      objectives: ["Put rooks behind passed pawns", "Cut off the enemy king with your rook", "Bring your king into play in the endgame", "Learn the Lucena position (stretch goal)"]
     },
     {
       date: "2027-02-26",
       title: "Learning from Classic Games",
-      description: "We play through a few famous games together and steal ideas from the masters.",
-      objectives: ["Follow a game in notation", "Predict the next move", "Name one idea to use in your own games"]
+      description: "We go through a couple of famous games on the demo board, starting with Morphy's Opera Game from 1858, and pause along the way so everyone can guess the next move.",
+      objectives: ["Follow a game written in notation", "Pick one idea to try in your own games"]
     },
     {
       date: "2027-03-05",
       title: "Calculation & Visualization",
-      description: "Seeing moves in your head before you play them. Training exercises to look a few moves ahead.",
-      objectives: ["Check every capture, check, and threat", "Calculate a two-move sequence without moving pieces", "Double-check before letting go of a piece"]
+      description: "Practice seeing a few moves ahead without touching the pieces. In the exercises, you have to describe the position after two or three moves before anyone moves anything.",
+      objectives: ["Check all captures, checks, and threats before moving", "Calculate a two-move sequence in your head"]
     },
     {
       date: "2027-03-12",
       title: "Tournament Prep",
-      description: "Everything you need for real tournaments: using a chess clock, writing down moves, and tournament manners.",
-      objectives: ["Use a chess clock", "Record a full game", "Know the touch-move rule and good sportsmanship"]
+      description: "Getting ready for outside tournaments: using a chess clock, keeping score, the touch-move rule, and basic etiquette like shaking hands and staying quiet during games.",
+      objectives: ["Play a full game with a clock", "Keep score for an entire game", "Follow touch-move without being reminded"]
     },
     {
       date: "2027-03-19",
       title: "Spring Tournament",
       tag: "Tournament",
-      description: "Putting it all together. A friendly tournament for every level, with a small celebration at the end.",
-      objectives: ["Play rated-style games with a clock", "Record every game", "Celebrate a great season!"]
+      description: "End-of-year tournament open to every level, this time with clocks and scoresheets. Small celebration afterward.",
+      objectives: ["Play every round with a clock and keep score"]
     }
   ];
 
